@@ -1,0 +1,58 @@
+{
+  "slug": "qual-voce-levaria-pouca-luz",
+  "tema": "8 plantas para casa com pouca luz",
+  "slides": [
+    {
+      "arquivo": "01-capa.png",
+      "tipo": "capa"
+    },
+    {
+      "arquivo": "02-planta.png",
+      "tipo": "planta"
+    },
+    {
+      "arquivo": "03-planta.png",
+      "tipo": "planta"
+    },
+    {
+      "arquivo": "04-planta.png",
+      "tipo": "planta"
+    },
+    {
+      "arquivo": "05-planta.png",
+      "tipo": "planta"
+    },
+    {
+      "arquivo": "06-planta.png",
+      "tipo": "planta"
+    },
+    {
+      "arquivo": "07-planta.png",
+      "tipo": "planta"
+    },
+    {
+      "arquivo": "08-planta.png",
+      "tipo": "planta"
+    },
+    {
+      "arquivo": "09-planta.png",
+      "tipo": "planta"
+    },
+    {
+      "arquivo": "10-final.png",
+      "tipo": "final"
+    }
+  ],
+  "creditos": [
+    "ImanFakhri / Wikimedia Commons (CC BY-SA 4.0)",
+    "Rajasekhar1961 / Wikimedia Commons (CC0)",
+    "Rudolphous / Wikimedia Commons (CC BY-SA 4.0)",
+    "Shuvaev / Wikimedia Commons (CC BY 4.0)",
+    "Joydeep / Wikimedia Commons (CC BY-SA 3.0)",
+    "David J. Stang / Wikimedia Commons (CC BY-SA 4.0)",
+    "Krzysztof Ziarnek, Kenraiz / Wikimedia Commons (CC BY-SA 4.0)",
+    "Marci Howdyshell / iNaturalist (CC BY)",
+    "Nino Barbieri / Wikimedia Commons (CC BY-SA 3.0)"
+  ],
+  "avisos": []
+}
